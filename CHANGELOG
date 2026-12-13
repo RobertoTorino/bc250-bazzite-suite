@@ -1,3 +1,11 @@
+Changelog: 12-12-2026 23:37:29
+
+Fixed. The README's title names this repository, bc250-bazzite-suite (owner, 12-12-2026).
+
+Changelog: 12-12-2026 12:54:51
+
+Added. Memory Manager's card says that it shows what the board runs, besides setting the VRAM split, GTT and swap and learning from your games.
+
 Changelog: 06-12-2026 05:25:47
 
 Fixed. The article says "An orange dot as soon as an update is out". It said a red dot, and the portal draws the dot

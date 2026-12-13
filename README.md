@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 
-# bc250-suite
+# bc250-bazzite-suite
 
 **Website dedicated to the BC250 Bazzite Suite.**
 
