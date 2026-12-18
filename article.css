@@ -83,6 +83,7 @@ img { max-width: 100%; display: block; }
   letter-spacing: .14em;
   text-transform: uppercase;
 }
+.hero__results { margin-left: 8px; color: #fff; text-decoration: none; }   /* the newest benchmark report */
 .hero h1 {
   margin: 0;
   max-width: 18ch;                  /* two lines for the headline (owner, 25-11-2026) */
