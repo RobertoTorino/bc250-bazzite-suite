@@ -175,7 +175,14 @@ footer { height:120px; }
 }
 @media (max-width:1100px) { .winner { grid-template-columns:minmax(0,1fr); } }
 @media (max-width:900px) { .wrap { padding:0 20px; } .duels, .two { grid-template-columns:minmax(0,1fr); } .metric { grid-template-columns:minmax(0,1fr) auto; gap:12px; } .metric > div { grid-column:1 / -1; grid-row:2; } .beam { grid-template-columns:68px minmax(0,1fr) 62px; gap:10px; } .beam b { font-size:22px; } header p { font-size:19px; } .read { gap:22px; } .read b { font-size:46px; } .powered { margin-left:0; } }
-</style></head><body>
+</style><style>
+.site { border-bottom:1px solid #1c2130; font-family:"Saira", system-ui, sans-serif; }
+.site .inner { max-width:1320px; margin:0 auto; padding:24px 40px 20px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 30px; }
+.site a { color:#8791a8; font-size:18px; font-weight:700; font-stretch:110%; text-decoration:none; }
+.site a:hover, .site a.on { color:#f3f6ff; } .site a.on { box-shadow:0 3px 0 #1e9bff; }
+.site .name { margin-right:auto; color:#f3f6ff; font-size:20px; font-stretch:115%; letter-spacing:.06em; text-transform:uppercase; }
+@media (max-width:900px) { .site .inner { padding:18px 20px 14px; } }
+</style></head><body><nav class="site"><div class="inner"><a class="name" href="../index.html">BC250 Bazzite Suite</a><a href="../index.html">Home</a><a href="../trend.html">Kernel &amp; Mesa trend</a><a class="on" href="../results/benchmark-2026-12.html">Bazzite vs Windows</a><a href="https://robertotorino.github.io/bc250-bazzite/">Wiki</a><a href="https://github.com/RobertoTorino/bc250-bazzite">GitHub</a></div></nav>
 <header><div class="wrap top"><ul class="slogan"><li>Real Hardware!</li><li>Official Games!</li><li>Real Tests!</li><li>Real Data!</li><li>Verified Results!</li></ul><h1>Bazzite<br><em>vs</em>Windows</h1>
 <p>BC-250 benchmark comparison: two boards, two games, every frame counted</p>
 <div class="who"><span><i style="--c:#ff5a00"></i>Bazzite</span><span><i style="--c:#1e9bff"></i>Windows</span><span class="powered">Powered by Nagi</span></div><section class="winner" style="--c:#1e9bff"><div><h2>Overall winner</h2><b class="name">Windows!</b></div><div class="score"><p><b>4</b> of 6 measurements</p><div class="cells" role="img" aria-label="Windows 4, Bazzite 2"><i style="--c:#1e9bff"></i><i style="--c:#1e9bff"></i><i style="--c:#1e9bff"></i><i style="--c:#1e9bff"></i><i style="--c:#ff5a00"></i><i style="--c:#ff5a00"></i></div><p class="split"><span>Windows 4</span><span>Bazzite 2</span></p></div><ul><li><b>Windows</b> is faster in both games.</li><li><b>Bazzite</b> is steadier in Cyberpunk 2077.</li><li class="sub">Based on two games. More will follow.</li></ul></section></div>
