@@ -212,6 +212,7 @@ footer { border-top: 1px solid var(--edge); padding: 60px 0 40px; color: var(--d
 footer .links { display: flex; flex-wrap: wrap; gap: 22px; margin-bottom: 30px; font-size: 18px; font-weight: 700; }
 footer h4 { color: var(--ink); margin: 24px 0 6px; font-size: 15px; text-transform: uppercase; letter-spacing: .12em; }
 footer p { margin: 0 0 10px; max-width: 70rem; }
+.legal, .legal h4 { color: silver; font-size: 13px; }  /* the license and the disclaimer (owner, 25-12-2026) */
 #spec-notes { margin-top: 18px; }
 
 @media (max-width: 900px) {
