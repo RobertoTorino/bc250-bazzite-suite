@@ -92,6 +92,7 @@ h1, h2, h3 { color: var(--ink); font-stretch: 125%; text-wrap: balance; }
 
 /* --- the two cards to the other pages ------------------------------------------------------------------------- */
 .links2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-top: 46px; padding-bottom: 10px; }
+.links2 > :only-child { grid-column: 1 / -1; }          /* no trend: the report's card takes the row */
 .box { display: block; padding: 26px; border: 1px solid var(--edge); border-radius: 18px; background: rgba(255, 255, 255, .02);
        color: var(--text); transition: border-color .15s, box-shadow .15s; }
 .box:hover { border-color: #2f3850; box-shadow: 0 0 30px rgba(30, 155, 255, .15); color: var(--text); }
@@ -112,6 +113,11 @@ h1, h2, h3 { color: var(--ink); font-stretch: 125%; text-wrap: balance; }
 .specs { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 28px; }
 .specs span { display: block; letter-spacing: .08em; font-size: 12px; line-height: 1.4; }
 .specs sup a, #spec-notes .mark { color: var(--windows); }
+.ecosystem { padding-top: 44px; padding-bottom: 40px; text-align: center; }
+.ecosystem p { margin: 14px 0 0; color: var(--dim); font-size: 16px; }
+.ecosystem p:nth-child(1) { margin: 0; color: var(--ink); font-size: 46px; font-weight: 800; font-stretch: 115%; letter-spacing: -.02em; line-height: 1.15; }
+.ecosystem p:nth-child(2) { margin: 10px 0 0; color: var(--ink); font-size: 26px; font-weight: 600; font-stretch: 110%; }
+.ecosystem .mark { color: var(--windows); }
 .band { border-top: 1px solid var(--edge); }
 .band--specs { margin-top: 40px; }
 .band:last-of-type { border-bottom: 1px solid var(--edge); }
